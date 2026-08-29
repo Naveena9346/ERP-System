@@ -1,0 +1,32 @@
+{
+  "name": "enterprise-erp-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-Grade Enterprise Resource Planning (ERP) System with 24+ Modules, 8 Roles, and Fullstack Architecture",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "dev:backend": "npm run dev --workspace=apps/backend",
+    "dev:frontend": "npm run dev --workspace=apps/frontend",
+    "test": "npm run test --workspace=apps/backend",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --ext .ts,.tsx"
+  },
+  "keywords": [
+    "erp",
+    "enterprise",
+    "hr",
+    "payroll",
+    "inventory",
+    "crm",
+    "finance",
+    "typescript",
+    "react",
+    "express"
+  ],
+  "author": "Antigravity Engineering",
+  "license": "MIT"
+}
