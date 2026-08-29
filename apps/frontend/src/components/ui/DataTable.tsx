@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Search, Download, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Search, Download, ChevronLeft, ChevronRight, Plus } from 'lucide-react';
 
 export interface Column<T> {
   header: string;
@@ -87,6 +87,7 @@ export function DataTable<T extends Record<string, any>>({
           </button>
           {onAddClick && (
             <button onClick={onAddClick} className="btn btn-primary" style={{ padding: '8px 14px' }}>
+              <Plus size={16} />
               <span>{addButtonLabel}</span>
             </button>
           )}

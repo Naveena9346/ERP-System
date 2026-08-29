@@ -40,6 +40,44 @@ A production-grade, modular, highly scalable Enterprise Resource Planning (ERP) 
 
 ---
 
+## Installation & Setup
+
+### Prerequisites
+- **Node.js**: v18.0.0 or higher (v20+ recommended)
+- **npm**: v9.0.0 or higher
+
+### Installation
+Run the following command to install workspace dependencies:
+```bash
+npm install
+```
+
+### Build System
+To compile all TypeScript packages and applications across the workspace:
+```bash
+npm run build
+```
+
+### Run Applications
+Run the backend REST API server and frontend React client concurrently or independently:
+
+- **Run Backend REST API (Port 5000):**
+  ```bash
+  npm run dev:backend
+  ```
+
+- **Run Frontend Client (Port 3000):**
+  ```bash
+  npm run dev:frontend
+  ```
+
+### Dependencies
+- **Backend:** Express, TypeScript, Zod, JWT (`jsonwebtoken`), Winston, Cors, Helmet
+- **Frontend:** React, React DOM, React Router DOM, Vite, Lucide React, Chart.js, Axios
+- **Shared Package:** Monorepo TypeScript DTOs, Enums, Interfaces, and RBAC Matrix
+
+---
+
 ## Documentation Index
 - [Architecture & Technical Design](docs/ARCHITECTURE.md)
 - [Database Design & ERD](docs/DATABASE_DESIGN.md)
@@ -51,4 +89,4 @@ A production-grade, modular, highly scalable Enterprise Resource Planning (ERP) 
 ---
 
 ## License
-MIT License — Enterprise Production Release
+Proprietary Enterprise License — All Rights Reserved. Confidential & Proprietary Software.
